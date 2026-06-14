@@ -1,0 +1,3 @@
+[console_scripts]
+my_client_app = middleware_pubsub.client:main
+my_server_app = middleware_pubsub.server:main
